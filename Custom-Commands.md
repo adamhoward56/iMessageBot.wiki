@@ -28,5 +28,5 @@ This custom command will be automatically loaded the next time the server is sta
   * `action` - Similar to the `func` type, but does not require a return value. Actions are fully custom, and expect that the command itself handles sending a message back to the user. For this reason, actions are called by the parser with parameters `(context, args)`. `context` is an object containing all fields about the message from the parser, and `args` is the same as those passed to the `func` type. To actually send a message (or multiple messages), you may call the function `sendResponse(context, message)` which parses the context object to determine the appropriate recipient, and a message to send to that recipient. You may call this as many (or as little) times as you would like in an `action` command. _Note_: the return value of an action command is ignored.
 
 * `desc` (String) - A description of what the command does.
-* `run` (Function) - The function called during command parsing. (Alternatively a string, when `type=='text'`).
+* `run` (Function) - The function called during command parsing. (Alternatively a string, when `type == 'text'`).
 * `usage` (String) - String used to help users interact with the command.
